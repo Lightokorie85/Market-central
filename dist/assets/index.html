@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Central</title>
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:  "Dancing Script", "sans-serif";
+    scroll-behavior: smooth;
+}
+.menu{
+    background: rgb(32, 32, 32);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    /* box-shadow: 0 0 40px brown; */
+    z-index: 100;
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+}
+.nav ul li{
+    padding: 0 25px;
+    font-size: 1.2rem;
+}
+.nav ul li:hover{
+    
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px;
+    border-top: none;
+    cursor: pointer;
+    box-shadow: 0 0 30px #f2f2f2;
+}
+.nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 2rem;
+    
+}
+.logo img{
+    height: 100px;
+    /* margin-bottom: 100px; */
+        text-transform: uppercase;
+
+}
+
+.dashboardContainer{
+    background: linear-gradient(rgba(181, 181, 245, 0.7), rgb(89, 89, 185, 0.4)),
+    url(/dist/assets/image/marketingGroup.jpg) no-repeat center center/cover;
+    height: 100vh;
+
+}
+.btnDev button{
+    padding: 20px 80px;
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size:1.2rem;
+    color: #fff;
+    /* position: center; */
+    align-content: center;
+}
+.btnDev button:hover{
+    transition: .4s ease;
+    background: rgb(89, 89, 185, 0.5);
+    cursor: pointer;
+    transform: translateY(10px);
+}
+.dashboardContainer{
+    align-content: center;
+    padding-right: 400px;
+    text-align: center;
+    color: #12032b;
+}
+.writeUp{
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+    margin-top: 20px;
+    margin-left: 10%;
+    font-weight: lighter;
+    font-size: 2rem;
+    justify-content: space-evenly;
+}
+.btn_txt button{
+    padding: 50px 80px;
+    background: transparent;
+    border: 2px solid #4a0a0a;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size:1.2rem;
+    color: #12032b;
+    align-content: center;
+    margin-right: 60px;
+}
+.btn_txt button:hover{
+    transition: .4s ease;
+    background: rgba(247, 181, 13, 0.5);
+    cursor: pointer;
+    transform: translateY(10px);
+}
+.Service_section{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    width: 100%;
+    height: 90px;
+    color: white;
+    text-align: center;
+    margin-bottom: 24px;
+    margin-top: 24px;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+.service1{
+    background: rgb(3, 34, 5);
+}
+.service2{
+    background: rgb(78, 16, 4);
+}
+.service3{
+    background: rgb(220, 105, 11);
+}
+.service4{
+    background: rgb(17, 190, 229);
+}
+</style>
+</head>
+<body>
+    <!-- Parent Container -->
+     <div>
+        <div class="parent">
+            <div class="menu">
+                <div class="logo">
+                    <img src="/dist/assets/image/MarketCentral Agency logo_20250810_092255_0000.png" alt="MarketCentral logo">
+
+                </div>
+                <!-- menubar -->
+                 <div class="menuIcon">
+                    <i class="fa-solid fa-bars"></i>
+                 </div>
+                 <!-- nav section -->
+                 <div class="nav">
+                    <ul>
+                        <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a> </li>
+                        <li><a href="#Service"><i class="fa-solid fa-laptop"></i> Services</a></li>
+                        <li><a href="#About"><i class="fa-solid fa-circle-user"></i> About</a></li>
+                        <li><a href="#Contact">Contact</a></li>
+                    </ul>
+                 </div>
+            </div>
+            <!-- Dashboard Container -->
+             <div class="dashboardContainer=" id="home">
+                <div class="dashboardContainer">
+                    <h2>Welcome To Market Central   </h2 font-size="2rem">
+                    <img src="/dist/assets/image/MarketCentral Agency logo_20250810_092255_0000.png" alt="">
+                    <p>Lets help you Elevate your brand</p>
+                    <div class="btnDev">
+                        <button>View my WOrk</button>
+                        <button>Call to Action</button>
+                    </div>
+                </div>
+             </div>
+             <!-- Services Container -->
+              <div class="Service" id="Service">
+                    <div class="writeUp">
+                        <div class="txt">
+                            <h3>
+                                    weather it is a product/Service, <br>
+                                    Event or Your brand, we're committed to <br>
+                                    help you get seen by the right persons!
+                            </h3>
+                        </div>
+                     <div class="btn_txt">
+                        <button>Call to Action</button>
+                     </div>
+                    </div>
+                    <div class="Service_section">
+                        <div class="service1"> MARKET MY  BRAND</div>
+                        <div class="service2">MARKET A PRODUCT</div>
+                        <div class="service3">PROMOTE AN EVENT</div>
+                        <div class="service4">HIRER AN INFLUENCE</div>
+                    </div>
+                    <div class="personalised">
+                        <div class="img">
+                            <img src="/dist/assets/image/3a23856a10e4182f2abb660f1aecfc4b.jpg" alt="">
+                        </div>
+                        <div class="txt2">
+                            <p>
+                                We provide personalized <br>
+                            strategies and make data driven <br>
+                            decisions. Ourresults are also <br>
+                            traceable with suitable analytics.
+                            </p>
+                        </div>
+                    </div>
+              </div>
+              <!-- About container -->
+               <div class="AboutContainer" id="About">
+                    <div>
+                        <p>
+                            We are a team of young experts <br>
+                            in marketing and promotion, <br>
+                            passionate about helping existing <br>
+                            and emerging businesses and <br>
+                            consept gain relevant <br>
+                            visibility to thrive.
+                        </p>
+                        <button class="marketerbtn">Join Our Team Marketers</button>
+                    </div>
+                    <div>
+                        <img src="/dist/assets/image/video_Cover.png" alt="">
+                    </div>
+               </div>
+
+               <!-- Sucessful Clients section -->
+               <div class="clients" id="Contact">
+                    <h2>W have worked For</h2>
+                    <div>
+                        <img src="/dist/assets/image/skindall homes-1.png" alt="">
+                    </div>
+                    <div>
+                        <img src="/dist/assets/image/SAVE_20250809_182258.jpg" alt="">
+                    </div>
+                    <div>
+
+                    </div>
+                    <div>
+                        <img src="/dist/assets/image/African.jpg" alt="">
+                    </div>
+                    <div>
+                        <img src="/dist/assets/image/MCHeritage.jpg" alt="">
+                    </div>
+               </div>
+
+               <!-- footer -->
+                <!-- <div class="footer" id="Contact">
+                        <h2>foot</h2>
+                </div> -->
+        </div>
+     </div>
+</body>
+</html>
